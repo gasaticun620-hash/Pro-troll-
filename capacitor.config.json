@@ -1,0 +1,8 @@
+{
+  "appId": "com.evilevels.game",
+  "appName": "EVIL LEVELS",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#131117"
+  }
+}
